@@ -1,19 +1,19 @@
 These steps are valid for a Linux system (Ubuntu)
 
-## Update the OS system
+## Update OS
 
 ```
 apt-get update
 apt_get upgrade -y
 ```
 
-## Ruby Installation
+## Ruby
 
 ```
 apt-get install ruby -y
 ```
 
-## Conda and Python Installation
+## Conda & Python
 - Refer to Anaconda [website](https://docs.anaconda.com/anaconda/install/linux/) for conda installation
 - Create conda environment s_np and install python libraries
 
@@ -21,7 +21,7 @@ apt-get install ruby -y
 conda create -n np python=3.6 pandas numpy scipy
 ```
 
-## OpenMPI installation
+## OpenMPI
 
 ```
 apt-get install build-essential 
@@ -33,7 +33,7 @@ make
 make install
 ```
 
-## Install R and R packages
+## R and R packages
 ```
 R --slave -e 'install.packages("fastDummies")'
 R --slave -e 'install.packages("optparse")'
@@ -53,7 +53,7 @@ R --slave -e 'install.packages("mlr")'
 R --slave -e 'install.packages("parallel")'
 ```
 
-## Install FIRE and MEME
+## FIRE and MEME
 These packages are for PWM module. If there is no plans for running running PWM network, skip this step.
 ```
 cd ${code_path}/packages/
