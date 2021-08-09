@@ -69,7 +69,7 @@ cd ${code_path}/packages/
 mkdir -p meme
 tar zxf meme-5.1.0.tar.gz
 cd meme-5.1.0
-./configure --prefix=/home/packages/meme --with-url=http://meme-suite.org/ --enable-$
+./configure --prefix=/home/packages/meme --with-url=http://meme-suite.org/ --enable-build-libxslt
 make
 make install
 ```
