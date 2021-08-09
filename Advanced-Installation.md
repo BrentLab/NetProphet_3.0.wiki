@@ -1,4 +1,4 @@
-These steps are valid for a Linux system (Ubuntu)
+These steps are valid for a Linux system and tested with Ubuntu 18.04
 
 ## Update OS
 
