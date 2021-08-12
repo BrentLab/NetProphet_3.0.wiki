@@ -1,4 +1,4 @@
-NetProphet can leverage the power of a SLURM environment. To do so, refer to these options and have them in np3 command:
+NetProphet can leverage the power of a SLURM environment. Refer to these options for NetProphet command:
 # General Options
 ```--flag_slurm``` "ON" to activate SLURM run
 
