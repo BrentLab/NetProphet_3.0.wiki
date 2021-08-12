@@ -45,9 +45,9 @@ In this example, only presents SLURM options. To be able to fully run NetProphet
     --lasso_slurm_mem 30GB \
     --bart_slurm_nodes 20 \
     --bart_slurm_ntasks \
-    --combine_slurm_mem 50G \
+    --combine_slurm_mem 50GB \
     --combine_slurm_nodes 11 \
     --combine_slurm_ntasks_per_node 1 \
-    --combine_slurm_cpus_per_task 1 \
+    --combine_slurm_cpus_per_task 1
     
 ```
