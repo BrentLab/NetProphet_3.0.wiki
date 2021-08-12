@@ -1,4 +1,6 @@
 NetProphet can leverage the power of SLURM environment. To do so, refer to these options and have them in np3 command:
+- general options
+    - p_out_dir_logs
 ```
 # general options
 p_out_dir_logs=/path/output/directory/for/logs/
