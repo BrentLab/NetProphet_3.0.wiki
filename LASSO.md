@@ -1,18 +1,20 @@
-<h1/>
-```--p_in_expr_target```
+# LASSO parameters
 
-```--p_in_expr_reg```
+```--p_in_expr_target``` log2 fold-changes of expression levels of the target genes. A .tsv file, rows and columns are indexed by the target gene ids and sample ids  
 
-```--flag_global_shrinkage```
+```--p_in_expr_reg``` log2 fold-changes of expression levels of the regulators. A .tsv file, rows and columns are indexed by the regulator ids and sample ids.  
 
-```--flag_local_shrinkage```
+```--flag_global_shrinkage``` "ON" for global shrinkage, "OFF" otherwise (default OFF).
 
-```--lasso_nbr_fold```
+```--flag_local_shrinkage``` "ON" for not using the global shrinkage, "OFF" otherwise (default ON).
 
-```--flag_microarray```
+```--lasso_nbr_fold``` number of CV for selecting optimal lambda. This parameters works only if ```flag_global_shrinkage``` is "ON" 
 
-```--lasso_slurm_nodes``` 
+```--flag_microarray``` 
 
+```--lasso_slurm_nodes```  number of nodes 
+
+# Command example
 
 ./${p_src_code}np3 \
     --flag_slurm "ON" \
