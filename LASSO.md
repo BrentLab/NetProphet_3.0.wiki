@@ -1,6 +1,6 @@
 # Parameters
 
-```-l``` flag for LASSO run
+```-l``` flag for LASSO run.
 ```--p_in_expr_target``` log2 fold-changes of expression levels of the target genes. A .tsv file, rows and columns are indexed by the target gene ids and sample ids  
 
 ```--p_in_expr_reg``` log2 fold-changes of expression levels of the regulators. A .tsv file, rows and columns are indexed by the regulator ids and sample ids.  
@@ -13,7 +13,7 @@
 
 ```--flag_microarray```  "MICROARRAY" for microarray expression data, "RNA-SEQ" for RNA-Seq data.
 
-```--p_out_dir``` path of the output directory for LASSO results.
+```--p_out_dir``` path of the output directory NetProphet results.
 
 ```--lasso_slurm_nodes```  number of nodes used for running each fold of CV. This parameter works only if ```flag_slurm``` is "ON".
 
