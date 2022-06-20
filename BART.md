@@ -19,4 +19,5 @@
 ${p_src_code}np3 -l \
     --p_in_expr_target ${p_src_code}toy_example/zev_expr_500_100_indexed \
     --p_in_expr_reg ${p_src_code}toy_example/zev_expr_reg_50_100_indexed \
+    --p_out_dir xxx
 ```
