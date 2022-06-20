@@ -8,25 +8,22 @@
 
 ```--flag_local_shrinkage``` "ON" for not using the global shrinkage, "OFF" otherwise (default ON).
 
-```--lasso_nbr_fold``` number of CV for selecting optimal lambda. This parameters works only if ```flag_global_shrinkage``` is "ON" 
+```--lasso_nbr_fold``` number of CV for selecting optimal lambda (default 10). This parameter works only if ```flag_global_shrinkage``` is "ON". 
 
-```--flag_microarray``` 
+```--flag_microarray```  "MICROARRAY" for microarray expression data, "RNA-SEQ" for RNA-Seq data.
 
-```--lasso_slurm_nodes```  number of nodes 
+```--p_out_dir``` path of the output directory for LASSO results.
 
-# Command example
+```--lasso_slurm_nodes```  number of nodes used for running each fold of CV. This parameter works only if ```flag_slurm``` is "ON".
 
-./${p_src_code}np3 \
-    --flag_slurm "ON" \
-    --mail_user "dabid@wustl.edu" \
-    --mail_type "FAIL" \
-    --p_out_dir_logs ${path_output_directory_for_logs} \
-    --data "name-of-the-job" \
-    --lasso_slurm_nodes 10 \
-    --lasso_slurm_mem 30GB \
-    --bart_slurm_nodes 20 \
-    --bart_slurm_ntasks \
-    --combine_slurm_mem 50GB \
-    --combine_slurm_nodes 11 \
-    --combine_slurm_ntasks_per_node 1 \
-    --combine_slurm_cpus_per_task 1
+```--lasso_slurm_mem``` memory used for the SLURM run. This parameter works only if ```flag_slurm``` is "ON".
+
+```--p_src_code``` path of the source code of NetProphet.
+
+# Command
+
+```
+${p_src_code}np3 -l \
+    --p_in_expr_target ${p_src_code}toy_example/zev_expr_500_100_indexed \
+    --p_in_expr_reg ${p_src_code}toy_example/zev_expr_reg_50_100_indexed
+```
