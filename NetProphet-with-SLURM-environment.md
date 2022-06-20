@@ -10,24 +10,6 @@ NetProphet can leverage the power of a SLURM environment. Refer to these options
 
 ```--data``` a string for name of run chosen by the user
 
-# Lasso Options
-```--lasso_slurm_nodes``` number of SLURM nodes ${SLURM_JOB_NUM_NODES}
-
-```--lasso_slurm_mem``` capacity of SLURM memory allocated by node ${SLURM_MEM_PER_NODE}
-
-# Bart Options
-```--bart_slurm_nodes``` number of SLURM nodes ${SLURM_JOB_NUM_NODES}
-
-```--bart_slurm_ntasks``` number of SLURM tasks per the allocated node ${SLURM_NTASKS}
-
-# Combination Options
-```--combine_slurm_mem``` capacity of SLURM memory allocated by a node ${SLURM_JOB_NUM_NODES}. It should be set to 1 unless flag_training="ON-CV". For 10-CV, set combine_slurm_mem to 11
-
-```--combine_slurm_nodes``` number of SLURM nodes ${SLURM_JOB_NUM_NODES}
-
-```--combine_slurm_ntasks_per_node``` number of SLURM tasks per the allocated node ${SLURM_NTASKS}
-
-```--combine_slurm_cpus_per_task``` number of SLURM cpus per the allocated task ${SLURM_CPUS_PER_TASK}
 
 
 
