@@ -1,4 +1,4 @@
-# LASSO parameters
+# Parameters
 
 ```-l``` flag for LASSO run
 ```--p_in_expr_target``` log2 fold-changes of expression levels of the target genes. A .tsv file, rows and columns are indexed by the target gene ids and sample ids  
