@@ -1,3 +1,5 @@
+# Parameters
+
 NetProphet can combine intermediate networks using integration method. TFs that have binding data, will be predicted by TFs-specific models, but TFs that do not have binding data, will be predicted by a model that was trained with all TFs.
 
 ```-c``` for running the combination module.
@@ -14,7 +16,7 @@ NetProphet can combine intermediate networks using integration method. TFs that 
 
 ```--p_out_dir``` path for output director, prediction and intermediate results will be save here.
 
-
+# Command
 - These parameters are effective only if SLURM is used, `flag_slurm ON`:
 
     ```combine_slurm_mem``` memory allocated, it corresponds to the `--mem` parameter in SLURM (default 20G).
