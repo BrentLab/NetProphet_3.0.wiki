@@ -1,3 +1,5 @@
+# Parameters
+
 NetProphet can be ran within a singularity container. Refer to these singularity parameters for NetProphet3 command:
 
 ```--flag_singularity``` "ON" to activate a singularity run.
@@ -6,6 +8,7 @@ NetProphet can be ran within a singularity container. Refer to these singularity
 
 ```--p_singularity_bindpath``` path of your home directory of your local computer. This path will be bound to the singularity container, so it can locate files in your computer. This path will set the variable `SINGULARITY_BINDPATH`
 
+# Command
 ```
 p_wd=/scratch/mblab/dabid/proj_net/
 p_src_code=${p_wd}code/NetProphet_3.0/
