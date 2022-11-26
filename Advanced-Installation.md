@@ -15,7 +15,7 @@ apt-get install ruby -y
 
 ## Conda & Python
 - Refer to Anaconda [website](https://docs.anaconda.com/anaconda/install/linux/) for conda installation
-- Create conda environment `np3` (it has be named np3) and install python libraries
+- Create conda environment `np3` (it has to be named np3) and install python libraries
 
 ```
 conda create -n np3 python=3.6 pandas numpy scipy
