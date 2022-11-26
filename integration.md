@@ -33,7 +33,7 @@ ${p_src_code}np3 -c \
     --l_in_name_net "lasso,de,bart,pwm" \
     --l_in_path_net "${p_out_dir}features/net_lasso.tsv,${p_src_code}toy_example/data_zev_de_shrunken_50_500_indexed,${p_out_dir}features/net_bart.tsv,${p_out_dir}features/net_pwm.tsv" \
     --flag_training ON-CV \
-    --combine_cv_nbr_fold 10 \
+    --in_nbr_reg 1 \
     --p_out_dir ${p_out_dir}10cv/ \
     --flag_singularity ON \
     --p_singularity_img /path/singularity/image \
@@ -45,7 +45,5 @@ ${p_src_code}np3 -c \
     --data zen \
     --combine_slurm_mem 10G \
     --combine_slurm_nodes 10 \
-    --combine_slurm_ntasks_per_node 2 \
-    --combine_slurm_cpus_per_task 2
-
+    --combine_slurm_ntasks 30
 ```
