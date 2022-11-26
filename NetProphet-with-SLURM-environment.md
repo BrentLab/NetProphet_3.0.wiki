@@ -1,4 +1,4 @@
-NetProphet can be ran in a SLURM environment. Refer to these SLURM parameters for NetProphet command:
+NetProphet can be ran in a SLURM environment. Refer to these SLURM parameters for NetProphet3 command:
 
 ```--flag_slurm``` "ON" to activate SLURM run.
 
