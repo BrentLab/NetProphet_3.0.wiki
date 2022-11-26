@@ -34,7 +34,7 @@ ${p_src_code}np3 -c \
     --l_in_path_net "${p_out_dir}features/net_lasso.tsv,${p_src_code}toy_example/data_zev_de_shrunken_50_500_indexed,${p_out_dir}features/net_bart.tsv,${p_out_dir}features/net_pwm.tsv" \
     --flag_training ON-CV \
     --in_nbr_reg 1 \
-    --p_out_dir ${p_out_dir}integrate/ \
+    --p_out_dir ${p_out_dir}integration/ \
     --flag_singularity ON \
     --p_singularity_img /path/singularity/image \
     --p_singularity_bindpath /your/home/dir/ \
