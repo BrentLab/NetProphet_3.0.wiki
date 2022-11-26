@@ -1,3 +1,5 @@
+# Parameters
+
 NetProphet can be ran in a SLURM environment. Refer to these SLURM parameters for NetProphet3 command:
 
 ```--flag_slurm``` "ON" to activate SLURM run.
@@ -10,6 +12,7 @@ NetProphet can be ran in a SLURM environment. Refer to these SLURM parameters fo
 
 ```--data``` a string for name of run chosen by the user. It correspond to -J parameter in SLURM
 
+# Command
 ```
 p_wd=/scratch/mblab/dabid/proj_net/
 p_src_code=${p_wd}code/NetProphet_3.0/
